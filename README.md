@@ -32,6 +32,8 @@ Against the judge's five criteria:
 
 How it was picked: 58 new candidates from one mechanism, the original going into storage after a replica unveiling (varying replica, venue and the fate of the original), were screened in shuffled anonymous groups, then compared pairwise with the published judge brief, both A/B orders, one pair per batch, on three judge models (haiku, sonnet, opus). Calibration first: on 21 real-ranked anchor pairs from seven contests we hold ranks in, haiku got 12 right and 2 inverted, sonnet 18 right and 3 inverted, opus 18 right and 2 inverted. No model inverted a wide-gap pair, and all three were kept. An earlier Earth Day edit of the zoo finalist led the round robin, and this line is its third edit. Against the previous entry the decider was 16 wins, 1 loss and 4 ties over 21 order-swapped games (85.7%, mean score 0.705): haiku 7 of 7, sonnet 7 of 7, opus 2 wins, 1 loss and 4 ties. Against the 10 entries ranked around the previous entry it went 29 wins, 0 losses and 1 tie. That neighbour test is weak evidence on this contest, because the previous entry also beat those neighbours locally despite ranking #434 against them, so the head-to-head decider carries the choice. The local panel is a proxy for the house judge, not the house judge itself.
 
+Test run: `cd entry-switch2 && MAKEFUN_OUTPUT_DIR=/home/hatch/workspace/stage/doomsday-test-out node main.ts` exited 0 and wrote `entry.txt`. The file was read back and compared with the line above: an exact match, 164 characters (164 bytes on disk), a single line with no newline or carriage return, and no trailing newline.
+
 ## License
 
 MIT
