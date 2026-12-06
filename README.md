@@ -40,6 +40,8 @@ Honest caveats: the local panel is a proxy for the house judge (z-ai/glm-5.3-fla
 
 Test run: `MAKEFUN_OUTPUT_DIR=<temp dir> node main.ts` exited 0 and wrote `entry.txt`. The file was read back and compared with the line above: an exact match, 143 characters (143 bytes on disk), a single line, and no trailing newline.
 
+Test run (2026-12-06): re-ran the entry today with MAKEFUN_OUTPUT_DIR set to a fresh temp dir; it exited 0 and wrote entry.txt containing exactly the line above — 143 characters, a single line, no trailing newline, byte-identical to the previous run. Deterministic.
+
 ## License
 
 MIT
